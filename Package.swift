@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BidMachine",
-            url: "https://bidmachine-ios.s3.amazonaws.com/BidMachine/3.8.2/package/BidMachine.xcframework.zip",
-            checksum: "d52a6776948b4da4250bf23045021d317efe1d8ccdc122c22438df8924e9a4e5"
+            url: "https://bidmachine-ios.s3.amazonaws.com/BidMachine/3.8.3/package/BidMachine.xcframework.zip",
+            checksum: "5bb287c93bc63bbe2767c8ce66e2029801fbab8a1124774250bc8359a6c03885"
         ),
         .target(
             name: "BidMachineTarget",
